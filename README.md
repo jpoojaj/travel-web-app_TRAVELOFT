@@ -1,4 +1,4 @@
-**Live site:** https://prakruthi401.github.io/travel-web-app_TRAVELOFT/
+**Live site:** https://jpoojaj.github.io/travel-web-app_TRAVELOFT/
 
 # TravelOft
 
